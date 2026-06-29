@@ -1,0 +1,10 @@
+Layer Pairs Export File for PCB: C:\Faculdade\Altium\assingment12-stlinkclonefinal-Murilo-Manoel\STFake\PCB1.PcbDoc
+LayersSetName=Top_Bot_Thru_Holes|DrillFile=pcb1.txt|DrillLayers=gtl,gp1,gp2,g1,g2,gbl
+LayersSetName=Top_1_Blind_Vias|DrillFile=pcb1.tx1|DrillLayers=gtl,gp1
+LayersSetName=Top_2_Blind_Vias|DrillFile=pcb1.tx2|DrillLayers=gtl,gp1,gp2
+LayersSetName=Top_3_Blind_Vias|DrillFile=pcb1.tx3|DrillLayers=gtl,gp1,gp2,g1
+LayersSetName=Top_4_Blind_Vias|DrillFile=pcb1.tx4|DrillLayers=gtl,gp1,gp2,g1,g2
+LayersSetName=1_Bot_Blind_Vias|DrillFile=pcb1.tx5|DrillLayers=gp1,gp2,g1,g2,gbl
+LayersSetName=2_Bot_Blind_Vias|DrillFile=pcb1.tx6|DrillLayers=gp2,g1,g2,gbl
+LayersSetName=3_Bot_Blind_Vias|DrillFile=pcb1.tx7|DrillLayers=g1,g2,gbl
+LayersSetName=4_Bot_Blind_Vias|DrillFile=pcb1.tx8|DrillLayers=g2,gbl

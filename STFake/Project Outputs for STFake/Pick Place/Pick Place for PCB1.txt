@@ -1,0 +1,51 @@
+Altium Designer Pick and Place Locations
+C:\Faculdade\Altium\assingment12-stlinkclonefinal-Murilo-Manoel\STFake\Project Outputs for STFake\Pick Place\Pick Place for PCB1.txt
+
+========================================================================================================================
+File Design Information:
+
+Date:       29/06/26
+Time:       13:08
+Revision:   Not in VersionControl
+Variant:    No variations
+Units used: mil
+
+Designator Comment                  Layer       Footprint           Center-X(mil) Center-Y(mil) Rotation Description                                                                                                      
+X1         8MHz                     BottomLayer ECS-80-12-33-JGN-TR -161.417      161.417       225      "Crystal 8MHz ±20ppm (Tol) ±30ppm (Stability) 12pF FUND 400Ohm 4-Pin Mini-CSMD T/R"                              
+U2         TLV7A03                  TopLayer    Regulator           -198.228      -203.346      180      "low-dropout (LDO) regulator with enable 4-X2SON -40 to 125; 200mA, ultra-low-IQ (400nA)"                        
+U1         STM32F103R8H6            BottomLayer STM32F103R8H6       0.000         0.000         225      "MCU 32-bit STM32F ARM Cortex M3 RISC 64KB Flash 2.5V/3.3V 64-Pin TFBGA Tray"                                    
+TP1        "Programming Testpoints" BottomLayer TESTPOINT4          -244.095      0.000         270      "Testpoint Pads for STM32 programming"                                                                           
+R16        82R                      BottomLayer Resistor0201        -31.496       -157.480      135      "82O 0201 Chip Resistor"                                                                                         
+R15        82R                      TopLayer    Resistor0201        -35.433       -122.047      180      "82O 0201 Chip Resistor"                                                                                         
+R14        82R                      TopLayer    Resistor0201        43.307        232.283       180      "82O 0201 Chip Resistor"                                                                                         
+R13        0R                       BottomLayer Resistor0201        -55.118       216.535       315      "0O 0201 Chip Resistor"                                                                                          
+R12        1K                       BottomLayer Resistor0201        43.307        -129.921      225      "1kO 0201 Chip Resistor"                                                                                         
+R11        82R                      BottomLayer Resistor0201        110.236       59.055        135      "82O 0201 Chip Resistor"                                                                                         
+R10        100K                     TopLayer    Resistor0201        7.874         -122.047      180      "100kO 0201 Chip Resistor"                                                                                       
+R9         0R                       TopLayer    Resistor0201        -34.449       103.347       180      "0O 0201 Chip Resistor"                                                                                          
+R8         1K                       BottomLayer Resistor0201        -82.677       82.677        225      "1kO 0201 Chip Resistor"                                                                                         
+R7         0R                       TopLayer    Resistor0201        -34.449       133.858       180      "0O 0201 Chip Resistor"                                                                                          
+R6         1K5                      TopLayer    Resistor0201        0.000         24.606        180      "1.5kO 0201 Chip Resistor"                                                                                       
+R5         82R                      TopLayer    Resistor0201        -35.433       -228.346      180      "82O 0201 Chip Resistor"                                                                                         
+R4         100K                     BottomLayer Resistor0201        66.929        106.299       315      "100kO 0201 Chip Resistor"                                                                                       
+R3         82R                      TopLayer    Resistor0201        15.748        -228.346      0        "82O 0201 Chip Resistor"                                                                                         
+R2         82R                      TopLayer    Resistor0201        0.000         -31.496       0        "82O 0201 Chip Resistor"                                                                                         
+R1         82R                      TopLayer    Resistor0201        70.866        -90.551       180      "82O 0201 Chip Resistor"                                                                                         
+D4         BAT54WS-7-F              TopLayer    BAT                 -149.606      -145.669      180      "Schottky Diode Sod323 T&r 3K Rohs Compliant: Yes"                                                               
+D3         "LED Red"                BottomLayer Diode0201           43.307        232.283       0        "LED Uni-Color Red 639nm 2-Pin Chip 0402(1006Metric) T/R"                                                        
+D2         "LED Green"              BottomLayer Diode0201           -66.929       -228.346      0        "LED Uni-Color Green 574nm 2-Pin Chip 0402(1006Metric) T/R"                                                      
+D1         "LED Red"                BottomLayer Diode0201           45.433        -228.346      0        "LED Uni-Color Red 639nm 2-Pin Chip 0402(1006Metric) T/R"                                                        
+CN2        "USB - 0480372200"       TopLayer    USBA                134.716       0.000         270      "USB Connector, 4 Contact(s), Male, Right Angle, Surface Mount Terminal, Locking, Plug"                          
+CN1        Header3x1                TopLayer    Header3x1           -134.350      0.000         270      "Conn Shrouded Header (4 Sides) HDR 3 POS 1mm Solder RA Side Entry SMD Micro Mate™ Bulk"                         
+C12        12pF                     BottomLayer Capacitor0201       -226.020      203.114       45       "Cap Ceramic 12pF 50V C0G 1% Pad SMD 0201 125C T/R Automotive AEC-Q200"                                          
+C11        100nF                    BottomLayer Capacitor0201       14.764        152.559       135      "Ceramic Capacitor, Multilayer, Ceramic, 10V, 10% +Tol, 10% -Tol, X5R, 15% TC, 0.1uF, Surface Mount, 0603M/0201" 
+C10        100nF                    BottomLayer Capacitor0201       135.827       -23.622       45       "Ceramic Capacitor, Multilayer, Ceramic, 10V, 10% +Tol, 10% -Tol, X5R, 15% TC, 0.1uF, Surface Mount, 0603M/0201" 
+C9         100nF                    BottomLayer Capacitor0201       -20.669       138.780       45       "Ceramic Capacitor, Multilayer, Ceramic, 10V, 10% +Tol, 10% -Tol, X5R, 15% TC, 0.1uF, Surface Mount, 0603M/0201" 
+C8         100nF                    BottomLayer Capacitor0201       -102.362      -66.929       225      "Ceramic Capacitor, Multilayer, Ceramic, 10V, 10% +Tol, 10% -Tol, X5R, 15% TC, 0.1uF, Surface Mount, 0603M/0201" 
+C7         100nF                    BottomLayer Capacitor0201       -129.921      -39.370       225      "Ceramic Capacitor, Multilayer, Ceramic, 10V, 10% +Tol, 10% -Tol, X5R, 15% TC, 0.1uF, Surface Mount, 0603M/0201" 
+C6         100nF                    BottomLayer Capacitor0201       -145.669      -23.622       225      "Ceramic Capacitor, Multilayer, Ceramic, 10V, 10% +Tol, 10% -Tol, X5R, 15% TC, 0.1uF, Surface Mount, 0603M/0201" 
+C5         2.2uF                    TopLayer    Capacitor0201       -141.732      -205.709      270      "10V 2.2uF X5R ±10% 0201 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"                                      
+C4         2.2uF                    TopLayer    Capacitor0201       -240.157      -208.661      90       "10V 2.2uF X5R ±10% 0201 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"                                      
+C3         100nF                    BottomLayer Capacitor0201       114.173       106.299       225      "Ceramic Capacitor, Multilayer, Ceramic, 10V, 10% +Tol, 10% -Tol, X5R, 15% TC, 0.1uF, Surface Mount, 0603M/0201" 
+C2         12pF                     BottomLayer Capacitor0201       -73.193       199.177       135      "Cap Ceramic 12pF 50V C0G 1% Pad SMD 0201 125C T/R Automotive AEC-Q200"                                          
+C1         100nF                    BottomLayer Capacitor0201       85.004        127.594       135      "Ceramic Capacitor, Multilayer, Ceramic, 10V, 10% +Tol, 10% -Tol, X5R, 15% TC, 0.1uF, Surface Mount, 0603M/0201" 

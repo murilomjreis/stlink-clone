@@ -1,0 +1,86 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: PCB1.PcbDoc   29/06/2026  13:12:55
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : PCB1.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      0.1mm (4mil)                                              Round             2         PTH        2.06mm (0.08inch)
+T2      0.2mm (8mil)                                              Round             3         PTH        12.00mm (0.47inch)
+T3      1.245mm (49mil)                                           Round             2         NPTH       4.50mm (0.18inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              7
+Layer Pair : Top Layer to Layer 1
+ASCII RoundHoles File : PCB1.TX1
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      0.1mm (4mil)                                              Round             2         PTH        1.00mm (0.04inch)
+T2      0.2mm (8mil)                                              Round             5         PTH        23.26mm (0.92inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              7
+Layer Pair : Top Layer to Layer 2
+ASCII RoundHoles File : PCB1.TX2
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T2      0.2mm (8mil)                                              Round             4         PTH        15.67mm (0.62inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              4
+Layer Pair : Top Layer to Layer 3
+ASCII RoundHoles File : PCB1.TX3
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      0.1mm (4mil)                                              Round             3         PTH        6.54mm (0.26inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              3
+Layer Pair : Top Layer to Layer 4
+ASCII RoundHoles File : PCB1.TX4
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      0.1mm (4mil)                                              Round             2         PTH        2.53mm (0.10inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              2
+Layer Pair : Layer 1 to Bottom Layer
+ASCII RoundHoles File : PCB1.TX5
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      0.1mm (4mil)                                              Round             12        PTH        21.25mm (0.84inch)
+T2      0.2mm (8mil)                                              Round             5         PTH        20.44mm (0.80inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              17
+Layer Pair : Layer 2 to Bottom Layer
+ASCII RoundHoles File : PCB1.TX6
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      0.1mm (4mil)                                              Round             10        PTH        18.96mm (0.75inch)
+T2      0.2mm (8mil)                                              Round             3         PTH        7.15mm (0.28inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              13
+Layer Pair : Layer 3 to Bottom Layer
+ASCII RoundHoles File : PCB1.TX7
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      0.1mm (4mil)                                              Round             6         PTH        9.33mm (0.37inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              6
+Layer Pair : Layer 4 to Bottom Layer
+ASCII RoundHoles File : PCB1.TX8
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      0.1mm (4mil)                                              Round             9         PTH        14.09mm (0.55inch)
+T2      0.2mm (8mil)                                              Round             1         PTH        0.00mm (0.00inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              10
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              69
+
+Total Processing Time (hh:mm:ss) : 00:00:00
