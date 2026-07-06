@@ -4,13 +4,14 @@ C:\Faculdade\Altium\assingment12-stlinkclonefinal-Murilo-Manoel\STFake\Project O
 ========================================================================================================================
 File Design Information:
 
-Date:       29/06/26
-Time:       13:08
-Revision:   Not in VersionControl
+Date:       06/07/26
+Time:       11:09
+Revision:   a44c2048e31d1f755e58db4c767a3a2cb23999e3
 Variant:    No variations
 Units used: mil
 
 Designator Comment                  Layer       Footprint           Center-X(mil) Center-Y(mil) Rotation Description                                                                                                      
+R17        0R                       TopLayer    Resistor0201        9.842         -82.677       270      "0O 0201 Chip Resistor"                                                                                          
 X1         8MHz                     BottomLayer ECS-80-12-33-JGN-TR -161.417      161.417       225      "Crystal 8MHz ±20ppm (Tol) ±30ppm (Stability) 12pF FUND 400Ohm 4-Pin Mini-CSMD T/R"                              
 U2         TLV7A03                  TopLayer    Regulator           -198.228      -203.346      180      "low-dropout (LDO) regulator with enable 4-X2SON -40 to 125; 200mA, ultra-low-IQ (400nA)"                        
 U1         STM32F103R8H6            BottomLayer STM32F103R8H6       0.000         0.000         225      "MCU 32-bit STM32F ARM Cortex M3 RISC 64KB Flash 2.5V/3.3V 64-Pin TFBGA Tray"                                    
@@ -31,7 +32,7 @@ R4         100K                     BottomLayer Resistor0201        66.929      
 R3         82R                      TopLayer    Resistor0201        15.748        -228.346      0        "82O 0201 Chip Resistor"                                                                                         
 R2         82R                      TopLayer    Resistor0201        0.000         -31.496       0        "82O 0201 Chip Resistor"                                                                                         
 R1         82R                      TopLayer    Resistor0201        70.866        -90.551       180      "82O 0201 Chip Resistor"                                                                                         
-D4         BAT54WS-7-F              TopLayer    BAT                 -149.606      -145.669      180      "Schottky Diode Sod323 T&r 3K Rohs Compliant: Yes"                                                               
+D4         BAT54WS-7-F              TopLayer    BAT                 -149.606      -145.669      180      "Schottky Diode Sod323 T&r 3K Rohs Compliant: Yes |Diodes Inc. BAT54WS-7-F"                                      
 D3         "LED Red"                BottomLayer Diode0201           43.307        232.283       0        "LED Uni-Color Red 639nm 2-Pin Chip 0402(1006Metric) T/R"                                                        
 D2         "LED Green"              BottomLayer Diode0201           -66.929       -228.346      0        "LED Uni-Color Green 574nm 2-Pin Chip 0402(1006Metric) T/R"                                                      
 D1         "LED Red"                BottomLayer Diode0201           45.433        -228.346      0        "LED Uni-Color Red 639nm 2-Pin Chip 0402(1006Metric) T/R"                                                        
