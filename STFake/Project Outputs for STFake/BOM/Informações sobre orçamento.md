@@ -23,4 +23,4 @@ Este documento apresenta as especificações técnicas, parâmetros de fabricaç
 
 - A imagem com valor de orçamento final para 5 placas (pedido mínimo):
 
-![[orcamento.png]]
+![Orçamento da PCBWay para 5 placas montadas](orcamento.png)
